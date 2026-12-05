@@ -8,6 +8,7 @@
 - **App menu icon on the i3 and bspwm bars** (Erik): a grid icon at the left opens leftwm's app menu (rofi with leftwm's `launcher2.rasi`, shipped in `scripts/rofi/`). i3 itself keeps i3bar; the icon is there for whoever switches i3 to polybar (ATT).
 - The menu icon sits on the bar's own background (it showed on a bright green square: the config's fallback `format-background = #00FF00` for modules that set none; found on picard).
 - The menu icon has room on the left and sits in the middle of the bar (Erik: it was pressed into the top-left corner, 3 px from the edge and 4 px from the top of a 30 px bar).
+- The menu icon is leftwm's grid (U+F00A), and bspwm's tiled-layout icon at the end of the workspaces is now the 4-square grid (U+F009), so the two no longer look the same (Erik).
 
 ### Technical Details
 - Remote `production` = `~/KIRO/kiro-polybar`, `origin` = `kirodubes/kiro-polybar-nemesis`. The package
