@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026.12.05
+
+### What Changed
+- **Testing twin `kiro-polybar-nemesis` created** from production `3b729a4` (Erik). Bar changes for the X11
+  editions that use kiro-polybar (bspwm, hlwm, i3) are tested here first.
+
+### Technical Details
+- Remote `production` = `~/KIRO/kiro-polybar`, `origin` = `kirodubes/kiro-polybar-nemesis`. The package
+  `provides`/`conflicts` `kiro-polybar`.
+
+### Files Modified
+- `CLAUDE.md`, `README.md`, `CHANGELOG.md`
+
 ## 2026.12.04
 
 ### What Changed

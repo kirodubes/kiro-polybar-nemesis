@@ -4,6 +4,8 @@
 
 # kiro-polybar
 
+> **Testing twin** of [kiro-polybar](https://github.com/kirodubes/kiro-polybar): installs instead of it (`provides`/`conflicts`) to test changes before they reach the released package. Not for daily use.
+
 Educational / tutorial repository for [polybar](https://github.com/polybar/polybar), a fast and easy-to-use status bar. Part of the `~/EDU/` learning series — a ready-to-use polybar config dropped on top of a fresh Arch / Kiro install.
 
 ## What's in this repo
