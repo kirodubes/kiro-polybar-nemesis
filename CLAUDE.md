@@ -8,7 +8,7 @@ editions that use it (kiro-bspwm, kiro-hlwm, kiro-i3; ATT installs it with them)
 **Hold:** nothing goes to production until Erik promotes, after testing.
 
 **Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
-`production` = `~/KIRO/kiro-polybar`). **Differs from production:** nothing yet.
+`production` = `~/KIRO/kiro-polybar`). **Differs from production:** `module/menu` (leftwm's app menu) first on `mainbar-i3` and `mainbar-bspwm`, with `scripts/rofi/launcher2.rasi` + `colors.rasi`.
 
 ## Project overview
 

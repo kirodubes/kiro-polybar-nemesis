@@ -5,13 +5,14 @@
 ### What Changed
 - **Testing twin `kiro-polybar-nemesis` created** from production `3b729a4` (Erik). Bar changes for the X11
   editions that use kiro-polybar (bspwm, hlwm, i3) are tested here first.
+- **App menu icon on the i3 and bspwm bars** (Erik): a grid icon at the left opens leftwm's app menu (rofi with leftwm's `launcher2.rasi`, shipped in `scripts/rofi/`). i3 itself keeps i3bar; the icon is there for whoever switches i3 to polybar (ATT).
 
 ### Technical Details
 - Remote `production` = `~/KIRO/kiro-polybar`, `origin` = `kirodubes/kiro-polybar-nemesis`. The package
   `provides`/`conflicts` `kiro-polybar`.
 
 ### Files Modified
-- `CLAUDE.md`, `README.md`, `CHANGELOG.md`
+- `CLAUDE.md`, `README.md`, `CHANGELOG.md`, `etc/skel/.config/polybar/config.ini`, `etc/skel/.config/polybar/scripts/rofi/` (new: `launcher2.rasi`, `colors.rasi` from kiro-leftwm)
 
 ## 2026.12.04
 
