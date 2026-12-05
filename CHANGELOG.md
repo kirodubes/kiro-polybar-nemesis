@@ -6,6 +6,7 @@
 - **Testing twin `kiro-polybar-nemesis` created** from production `3b729a4` (Erik). Bar changes for the X11
   editions that use kiro-polybar (bspwm, hlwm, i3) are tested here first.
 - **App menu icon on the i3 and bspwm bars** (Erik): a grid icon at the left opens leftwm's app menu (rofi with leftwm's `launcher2.rasi`, shipped in `scripts/rofi/`). i3 itself keeps i3bar; the icon is there for whoever switches i3 to polybar (ATT).
+- The menu icon sits on the bar's own background (it showed on a bright green square: the config's fallback `format-background = #00FF00` for modules that set none; found on picard).
 
 ### Technical Details
 - Remote `production` = `~/KIRO/kiro-polybar`, `origin` = `kirodubes/kiro-polybar-nemesis`. The package
